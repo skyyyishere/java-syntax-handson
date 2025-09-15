@@ -1,0 +1,47 @@
+PERTANYAAN ANALISIS
+
+Bagian A: Sintaks dan Penamaan
+1. Analisis Error:
+- int 2number = 10; -> int number = 10;
+- String first name = "Budi"; -> String firstname = "Budi";
+- int class = 25; -> int Class = 25;
+
+2. Naming Convention:
+- namaLengkapMahasiswa = Dimulai dengan huruf kecil, kata berikutnya dimulai dengan huruf besar.
+- ipkSemesterLalu = Sama seperti diatas, Nama variabel jelas menggambarkan makna.
+- alamatRumah = Sama seperti diatas, Nama singkat, jelas, dan tidak ambigu.
+
+3. Class Naming:
+Karena dalam Java, nama class diharuskan menggunakan aturan konvensi penamaan class. Dan jika tetap dilakukan run, maka
+akan terjadi error pada saat menjalankan perintah.
+
+Bagian B: Tipe Data dan Casting
+1. Pemilihan Tipe Data:
+- Menggunakan Double = Memberikan hasil perhitungan hingga desimal (cont. 7/2 = 3.5)
+- Menggunakan int = Memberikan hasil bulat (cont. 7/2 = 3)
+
+
+2. Data Loss Experiment:
+Data loss paling signifikan ada pada konversi long -> int dan int -> byte.
+(cont. long: 2147483658 -> int: -2147483638)
+
+3. Overflow Analysis:
+Terjadi error apabila kita menginput nilai 300 pada tipe byte, itu karena 300 sudah melebihi rentang byte.
+
+4. Practical Impact:
+DataLossStudy lebih berisiko karena menyangkut data nyata (populasi, uang, waktu).
+(cont. Konversi mata uang -> kehilangan pecahan akan sangat merugikan)
+
+Bagian C: Input/Output
+1. Scanner Implementation:
+- nextLine() = bisa membaca seluruh baris hingga spasi, cocok untuk nama lengkap.
+- nextInt() = cocok untuk data numerik tanpa pecahan, data berbentuk angka bulat.
+- nextDouble() = IPK mempunyai 2 digit dibelakang koma sehingga double lebih presisi dibanding float dalam hal IPK.
+- nextFloat() = float cocok untuk digunakan pada data sepert tinggi badan, karena nilainya tidak seteliti IPK.
+- nextBoolean() = digunakan untuk membaca 2 kemungkinan, yaitu true dan false.
+
+2. Input Validation:
+Yang akan terjadi adalah :
+- Input di luar angka 0-100 akan tetap diterima karena di bagian main masih belum menggunakan validasi.
+- Jika diganti input biasa dengan inputNilai(), program akan memaksa user untuk memasukkan angka valid dan menolak
+salah.
